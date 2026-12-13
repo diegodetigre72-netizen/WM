@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: world-match
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
